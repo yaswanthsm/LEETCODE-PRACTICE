@@ -18,4 +18,3 @@ class Solution(object):
                 else:
                     u=mid-1
         return -1
-            
